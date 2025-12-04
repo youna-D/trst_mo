@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code - Formation Qualiopi</title>
+    <style>
+        @page {
+            margin: 2cm;
+        }
+        
+        body {
+            font-family: 'Century Gothic', 'Arial', sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+            background: white;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 5px solid #fced05;
+        }
+
+        .header h1 {
+            font-family: 'Bahnschrift', 'Arial Black', sans-serif;
+            color: #87888a;
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .header h2 {
+            font-family: 'Bahnschrift', sans-serif;
+            color: #333;
+            font-size: 1.3em;
+            font-weight: normal;
+            margin-top: 10px;
+        }
+
+        .qr-container {
+            text-align: center;
+            margin: 50px 0;
+            padding: 40px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            border: 3px solid #fced05;
+        }
+
+        .qr-container img {
+            max-width: 350px;
+            width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+
+        .instructions {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .instructions h3 {
+            font-family: 'Bahnschrift', sans-serif;
+            color: #87888a;
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 5px;
+            border-left: 4px solid #fced05;
+        }
+
+        .step-number {
+            background: #fced05;
+            color: #333;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .step-text {
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+
+        .info-box {
+            background: #87888a;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .info-box h4 {
+            font-family: 'Bahnschrift', sans-serif;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            color: #fced05;
+        }
+
+        .info-box p {
+            font-size: 1em;
+            line-height: 1.8;
+            margin: 5px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 3px solid #87888a;
+            color: #666;
+        }
+
+        .footer p {
+            margin: 8px 0;
+            font-size: 0.95em;
+        }
+
+        .url-display {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            text-align: center;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            word-break: break-all;
+            color: #555;
+        }
+
+        @media print {
+            body {
+                padding: 20px;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Sensibilisation aux process internes Qualiopi</h1>
+        <h2>Formation pour les formateurs de Bâtiment CFA Bretagne</h2>
+        <p style="margin-top: 15px; color: #666; font-size: 1.1em;">📅 Lundi 9 décembre 2025 | ⏱️ 4 heures</p>
+    </div>
+
+    <div class="qr-container">
+        <h3 style="font-family: 'Bahnschrift', sans-serif; color: #87888a; margin-bottom: 20px;">
+            📱 Scannez ce QR Code pour accéder au programme complet
+        </h3>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=350x350&data=https://claude.ai/public/artifacts/3af25dee-5e94-4c72-84b6-89eb905b6e4c&color=87888a&bgcolor=fced05" 
+             alt="QR Code Formation Qualiopi">
+        <div class="url-display">
+            https://claude.ai/public/artifacts/3af25dee-5e94-4c72-84b6-89eb905b6e4c
+        </div>
+    </div>
+
+    <div class="instructions">
+        <h3>📲 Comment scanner le QR Code ?</h3>
+        
+        <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-text">
+                <strong>Ouvrez l'appareil photo</strong> de votre smartphone ou tablette
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-text">
+                <strong>Pointez la caméra</strong> vers le QR Code ci-dessus
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-text">
+                <strong>Appuyez sur la notification</strong> qui apparaît à l'écran
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">4</div>
+            <div class="step-text">
+                <strong>Consultez le programme détaillé</strong> directement sur votre appareil
+            </div>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h4>📍 Informations pratiques</h4>
+        <p><strong>Lieu :</strong> Bâtiment CFA Bretagne - 60 Avenue du Canada, 35200 Rennes</p>
+        <p><strong>Public :</strong> Formateurs (enseignement général et professionnel)</p>
+        <p><strong>Prérequis :</strong> Aucun</p>
+    </div>
+
+    <div class="info-box" style="background: white; border: 2px solid #fced05; color: #333;">
+        <h4 style="color: #87888a;">📧 Contact</h4>
+        <p><strong>Youna DAVENEL</strong></p>
+        <p>Référente formation</p>
+        <p style="color: #555;">youna.davenel@bati-formation.bzh</p>
+    </div>
+
+    <div class="footer">
+        <p><strong>Bâtiment CFA Bretagne</strong></p>
+        <p>Le réseau de l'apprentissage BTP</p>
+        <p style="margin-top: 15px; font-size: 0.85em;">
+            Document généré le <?php echo date('d/m/Y'); ?> <span id="date"></span>
+        </p>
+    </div>
+
+    <script>
+        // Afficher la date actuelle
+        const today = new Date();
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('date').textContent = today.toLocaleDateString('fr-FR', options);
+    </script>
+
+</body>
+</html>
